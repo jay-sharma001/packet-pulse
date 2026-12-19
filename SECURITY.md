@@ -8,7 +8,7 @@ The maintained public release is v1.0. Security fixes will be recorded in the ch
 
 ## Reporting an issue
 
-For vulnerabilities, contact the maintainer [Jay Sharma](https://github.com/JAY0001-gla) privately if a private contact channel is available. If not, open a [GitHub issue](https://github.com/JAY0001-gla/packet-pulse/issues/new) requesting a private disclosure channel; do not include exploit details, credentials, or sensitive data in public issues.
+For vulnerabilities, contact the maintainer [Jay Sharma](https://github.com/jay-sharma001) privately if a private contact channel is available. If not, open a [GitHub issue](https://github.com/jay-sharma001/packet-pulse/issues/new) requesting a private disclosure channel; do not include exploit details, credentials, or sensitive data in public issues.
 
 Include the affected version, browser, minimal reproduction, expected behavior and impact. Do not test third-party systems without permission.
 

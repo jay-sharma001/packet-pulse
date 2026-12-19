@@ -4,7 +4,7 @@
 
 Packet Pulse is a browser-based interactive computer networking laboratory by **Jay Sharma**. The Unified Neon Edition combines a shared, deterministic virtual networking engine with cinematic visual instruments and guided learning. It is designed for students, educators and curious network engineers. No backend, account, paid dependency or external API is required by the application.
 
-**[Launch Packet Pulse](https://packet-pulse-psi.vercel.app/)** · **[Project overview](https://packet-pulse-psi.vercel.app/about.html)** · **[Jay Sharma — GitHub profile](https://github.com/JAY0001-gla)**
+**[Launch Packet Pulse](https://packet-pulse-psi.vercel.app/)** · **[Project overview](https://packet-pulse-psi.vercel.app/about.html)** · **[Jay Sharma — GitHub profile](https://github.com/jay-sharma001)**
 
 ![Packet Pulse Mission Control](docs/screenshots/mission-control.png)
 
@@ -52,9 +52,9 @@ The application does not transmit real user data, read browser history, contact 
 
 ## Attribution and licensing
 
-Project credit: **[Jay Sharma](https://github.com/JAY0001-gla)**. This release includes a project licensing notice, not a grant of an open-source license. See [LICENSE.md](LICENSE.md). The owner should decide and confirm licensing before inviting reuse.
+Project credit: **[Jay Sharma](https://github.com/jay-sharma001)**. This release includes a project licensing notice, not a grant of an open-source license. See [LICENSE.md](LICENSE.md). The owner should decide and confirm licensing before inviting reuse.
 
 ## Related educational projects by Jay Sharma
 
-- **[Kernel Pulse](https://kernel-pulse-omega.vercel.app/)** — Interactive operating system simulator. [Source repository](https://github.com/JAY0001-gla/kernel-pulse).
-- **[PhisPlay](https://phisplay.vercel.app/)** — Interactive cyber-awareness experiences. [Source repository](https://github.com/JAY0001-gla/PHISPLAY).
+- **[Kernel Pulse](https://kernel-pulse-omega.vercel.app/)** — Interactive operating system simulator. [Source repository](https://github.com/jay-sharma001/kernel-pulse).
+- **[PhisPlay](https://phisplay.vercel.app/)** — Interactive cyber-awareness experiences. [Source repository](https://github.com/jay-sharma001/PHISPLAY).
