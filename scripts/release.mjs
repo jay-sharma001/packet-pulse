@@ -11,7 +11,7 @@ const head=origin?`<link rel="canonical" href="${origin}/"><meta property="og:ur
 rmSync(out,{recursive:true,force:true});mkdirSync(out,{recursive:true});
 for(const path of ['src','assets'])cpSync(resolve(root,path),resolve(out,path),{recursive:true});
 let html=readFileSync(resolve(root,'index.html'),'utf8').replace('<!-- RELEASE_URL_METADATA -->',head+(preview?'<meta name="robots" content="noindex, nofollow">':''));
-const author='https://github.com/JAY0001-gla';
+const author='https://github.com/jay-sharma001';
 const data={"@context":"https://schema.org","@type":"WebApplication",name:"Packet Pulse",...(origin?{url:origin+"/"}:{}),description:"Interactive computer networking simulator with 23 workspaces and 40 guided practical experiments.",applicationCategory:"EducationalApplication",operatingSystem:"Any modern web browser",browserRequirements:"Requires JavaScript",softwareVersion:"1.0",isAccessibleForFree:true,creator:{"@type":"Person",name:"Jay Sharma",url:author},offers:{"@type":"Offer",price:0,priceCurrency:"USD"}};
 html=html.replace('<!-- RELEASE_STRUCTURED_DATA -->',`<script type="application/ld+json">${JSON.stringify(data)}</script>`);
 html=html.replace('</footer>','<a href="about.html" style="color:inherit">About Packet Pulse</a></footer>');
